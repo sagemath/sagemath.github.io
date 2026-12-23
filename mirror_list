@@ -1,4 +1,4 @@
-# Sage Mirror List - Wed Dec 23 04:24:28 2026
+# Sage Mirror List - Wed Dec 23 13:47:30 2026
 # python usage:
 # import urllib
 # eval(urllib.urlopen('http://www.sagemath.org/mirror_list').read())
